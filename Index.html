@@ -1,1 +1,210 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUREX | Think Beyond Limits</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #080b16;
+            color: white;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+            background: #101528;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+            color: #8b9cff;
+            letter-spacing: 4px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px 20px;
+            background: radial-gradient(circle, #202c57, #080b16 70%);
+        }
+
+        .hero h1 {
+            font-size: clamp(45px, 9vw, 85px);
+            letter-spacing: 8px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #8495ff;
+        }
+
+        .hero p {
+            max-width: 600px;
+            line-height: 1.8;
+            color: #c4c9dc;
+            font-size: 17px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 15px 32px;
+            background: #788bff;
+            color: white;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .section {
+            padding: 75px 8%;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 34px;
+            margin-bottom: 20px;
+        }
+
+        .section p {
+            color: #b7bfd3;
+            line-height: 1.8;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: #151c32;
+            padding: 35px 20px;
+            border-radius: 15px;
+            border: 1px solid #293455;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            border-color: #8495ff;
+        }
+
+        .card h3 {
+            color: #9baaff;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background: #101528;
+            padding: 25px;
+            text-align: center;
+            color: #aeb6cc;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero h1 {
+                letter-spacing: 4px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">AUREX</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Explore</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>THINK <span>BEYOND.</span></h1>
+
+    <p>
+        Welcome to AUREX — a new digital experience
+        built around creativity, technology and innovation.
+        Explore possibilities. Create something extraordinary.
+    </p>
+
+    <a href="#about" class="btn">Discover AUREX</a>
+</section>
+
+<section class="section" id="about">
+    <h2>Welcome to AUREX</h2>
+
+    <p>
+        We believe the future belongs to those who imagine,
+        innovate and take action. AUREX is a platform
+        designed to bring new digital possibilities together.
+    </p>
+</section>
+
+<section class="section" id="services">
+    <h2>Explore Our World</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Technology</h3>
+            <p>Discover new ideas and digital innovations.</p>
+        </div>
+
+        <div class="card">
+            <h3>Gaming</h3>
+            <p>Explore the exciting world of gaming.</p>
+        </div>
+
+        <div class="card">
+            <h3>Innovation</h3>
+            <p>Think creatively and build something new.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 AUREX. All Rights Reserved.</p>
+    <p>Think Beyond Limits.</p>
+</footer>
+
+</body>
+</html>
